@@ -199,6 +199,6 @@ This project is licensed under the **MIT License** — see [LICENSE](LICENSE) fo
 
 ## 👨‍💻 Author
 
-**Your Name**  
-Data Science Student  
-[LinkedIn](https://linkedin.com) • [GitHub](https://github.com)
+**Akash Suryawanshi**  
+Data Science, AI&ML Student  
+[LinkedIn](https://linkedin.com/in/akashsuryawanshi04) • [GitHub](https://github.com)
