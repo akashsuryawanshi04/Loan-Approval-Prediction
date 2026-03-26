@@ -24,6 +24,22 @@
 
 ---
 
+## 🖥️ Screenshots
+
+
+
+
+### 🔐 Prediction 1
+![Prediction 1](Screenshots/1.jpg)
+
+---
+
+### 📊 Prediction 2
+![Prediction 2](Screenshots/2.jpg)
+
+---
+
+
 ## 📁 Project Structure
 
 ```
